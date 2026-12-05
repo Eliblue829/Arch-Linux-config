@@ -1,14 +1,27 @@
 # Arch-Linux-config
 
+### 주요 설치 패키지
+```text
 sway foot noto-fonts-cjk fcitx5 fcitx5-gtk fcitx5-configtool fcitx5-hangul swaybg waybar dbus xdg-desktop-portal-wlr xdg-desktop-portal-gtk gamescope nwg-look xorg-xwayland zram-generator grim slurp wl-clipboard thunar gvfs yay-bin pipewire-pulse mousepad polkit-gnome timeshift btop ncdu
+```
+
+### 입력기 환경변수 (`/etc/environment`)
+```bash
 sudo nano /etc/environment
+
 GTK_IM_MODULE=fcitx
 QT_IM_MODULE=fcitx
 XMODIFIERS=@im=fcitx
+```
 
+### Steam 실행 옵션
+```bash
 gamescope -W 1920 -H 1080 -f -- %command%
+```
 
-[dani@archlinux ~]$ pacman -Qe
+### 설치된 패키지 목록 (`pacman -Qe`)
+```text
+[dani@archlinux ~]\$ pacman -Qe
 base 3-3
 base-devel 1-2
 btop 1.4.8-1
@@ -68,8 +81,4 @@ xfdesktop 4.20.2-1
 xfwm4 4.20.0-2
 yay-bin 13.1.0-1
 zram-generator 1.2.1-1
-
-
-
-
-
+```
