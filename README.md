@@ -2,8 +2,9 @@
 
 ### 주요 설치 패키지
 ```text
-sway foot noto-fonts-cjk fcitx5 fcitx5-gtk fcitx5-configtool fcitx5-hangul swaybg waybar dbus xdg-desktop-portal-wlr xdg-desktop-portal-gtk gamescope nwg-look xorg-xwayland zram-generator grim slurp wl-clipboard thunar gvfs yay-bin pipewire-pulse mousepad polkit-gnome timeshift btop ncdu
+sudo pacman -S sway foot noto-fonts-cjk fcitx5 fcitx5-gtk fcitx5-configtool fcitx5-hangul swaybg waybar dbus xdg-desktop-portal-wlr xdg-desktop-portal-gtk gamescope nwg-look xorg-xwayland zram-generator grim slurp wl-clipboard thunar gvfs pipewire-pulse mousepad polkit-gnome timeshift btop ncdu
 ```
+(yay-bin)
 
 ### 입력기 환경변수 (`/etc/environment`)
 ```bash
